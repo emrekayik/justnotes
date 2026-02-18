@@ -1,0 +1,39 @@
+{
+	"app": {
+		"name": "nootle"
+	},
+	"dashboard": {
+		"title": "Gösterge Paneli",
+		"welcome": "Tekrar hoş geldiniz! Günlük özetiniz burada.",
+		"quick_actions": "Hızlı Erişim",
+		"metrics_divider": "Metrikleriniz",
+		"current_metrics": "Mevcut Metrikler",
+		"activity_overview": "Aktivite Özeti",
+		"categories": "Kategoriler"
+	},
+	"navigation": {
+		"home": "Ana Sayfa",
+		"statistics": "İstatistikler",
+		"notes": "Notlar",
+		"notebooks": "Defterler",
+		"todos": "Yapılacaklar",
+		"timer": "Zamanlayıcı",
+		"create_edit": "Oluştur ve düzenle",
+		"organize_content": "İçeriği düzenle",
+		"manage_tasks": "Görevleri yönet",
+		"pomodoro_focus": "Pomodoro odaklanması"
+	},
+	"settings": {
+		"title": "Ayarlar",
+		"language": "Dil",
+		"language_tr": "Türkçe",
+		"language_en": "İngilizce",
+		"about": "Hakkında",
+		"theme": "Tema",
+		"theme_light": "Açık",
+		"theme_dark": "Koyu",
+		"theme_system": "Sistem",
+		"general": "Genel",
+		"appearance": "Görünüm"
+	}
+}

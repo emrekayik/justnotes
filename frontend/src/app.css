@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+/* Tailwind Source Configuration */
+@source "../src/**/*.{html,js,svelte,ts}";
+
+/* Dark mode configuration using data-theme attribute */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@plugin 'daisyui' {
+	themes: light --default, dark --prefersdark;
+}
+@plugin '@tailwindcss/typography';
+
+/* Custom Theme Config (DaisyUI 5 / Tailwind 4) */
+/*
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+}
+*/
+
+@layer base {
+	body {
+		@apply bg-base-200 text-base-content;
+	}
+}
+
+/* Wails Draggable Utilities */
+.draggable {
+	--wails-draggable: drag;
+}
+
+.draggable button,
+.draggable a,
+.draggable input,
+.draggable .dropdown {
+	--wails-draggable: no-drag;
+}
+
+/* View Transitions for Theme Toggle */
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+
+/* Custom Scrollbar Styles */
+body, .overflow-y-auto {
+    &::-webkit-scrollbar-track {
+        background: oklch(var(--b3)); 
+    }
+    &::-webkit-scrollbar-thumb {
+        background: oklch(var(--p));
+        border-radius: 9999px;
+        border: 3px solid oklch(var(--b3));
+    }
+    &::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+    }
+    &::-webkit-scrollbar-thumb:hover {
+        background: oklch(var(--pf));
+    }
+}

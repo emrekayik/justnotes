@@ -1,0 +1,39 @@
+{
+	"app": {
+		"name": "nootle"
+	},
+	"dashboard": {
+		"title": "Dashboard",
+		"welcome": "Welcome back! Here's your daily overview.",
+		"quick_actions": "Quick Actions",
+		"metrics_divider": "Your Metrics",
+		"current_metrics": "Current Metrics",
+		"activity_overview": "Activity Overview",
+		"categories": "Categories"
+	},
+	"navigation": {
+		"home": "Home",
+		"statistics": "Statistics",
+		"notes": "Notes",
+		"notebooks": "Notebooks",
+		"todos": "Todos",
+		"timer": "Timer",
+		"create_edit": "Create & edit",
+		"organize_content": "Organize content",
+		"manage_tasks": "Manage tasks",
+		"pomodoro_focus": "Pomodoro focus"
+	},
+	"settings": {
+		"title": "Settings",
+		"language": "Language",
+		"language_tr": "Turkish",
+		"language_en": "English",
+		"about": "About",
+		"theme": "Theme",
+		"theme_light": "Light",
+		"theme_dark": "Dark",
+		"theme_system": "System",
+		"general": "General",
+		"appearance": "Appearance"
+	}
+}

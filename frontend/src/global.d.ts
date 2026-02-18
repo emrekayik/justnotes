@@ -1,0 +1,19 @@
+import type { CalendarRangeProps, CalendarMonthProps, CalendarDateProps } from 'cally';
+
+type Theme = {
+	value: 'system' | 'light' | 'dark';
+};
+
+type MapEvents<T> = {
+	[K in keyof T as K extends `on${infer E}` ? `on:${Lowercase<E>}` : K]: T[K];
+};
+
+/// <reference types="@sveltejs/kit" />
+declare module 'akar-icons-svelte';
+declare module 'svelte/elements' {
+	interface SvelteHTMLElements {
+		'calendar-range': MapEvents<CalendarRangeProps>;
+		'calendar-month': MapEvents<CalendarMonthProps>;
+		'calendar-date': MapEvents<CalendarDateProps>;
+	}
+}
